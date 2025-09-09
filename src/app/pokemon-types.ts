@@ -1,0 +1,20 @@
+export const POKEMON_TYPE_ICONS: Record<string, string> = {
+  "bug": "https://raw.githubusercontent.com/luizbinario/pokemon-type-icons/main/icons/bug.svg",
+  "dark": "https://raw.githubusercontent.com/luizbinario/pokemon-type-icons/main/icons/dark.svg",
+  "dragon": "https://raw.githubusercontent.com/luizbinario/pokemon-type-icons/main/icons/dragon.svg",
+  "electric": "https://raw.githubusercontent.com/luizbinario/pokemon-type-icons/main/icons/electric.svg",
+  "fairy": "https://raw.githubusercontent.com/luizbinario/pokemon-type-icons/main/icons/fairy.svg",
+  "fighting": "https://raw.githubusercontent.com/luizbinario/pokemon-type-icons/main/icons/fighting.svg",
+  "fire": "https://raw.githubusercontent.com/luizbinario/pokemon-type-icons/main/icons/fire.svg",
+  "flying": "https://raw.githubusercontent.com/luizbinario/pokemon-type-icons/main/icons/flying.svg",
+  "ghost": "https://raw.githubusercontent.com/luizbinario/pokemon-type-icons/main/icons/ghost.svg",
+  "grass": "https://raw.githubusercontent.com/luizbinario/pokemon-type-icons/main/icons/grass.svg",
+  "ground": "https://raw.githubusercontent.com/luizbinario/pokemon-type-icons/main/icons/ground.svg",
+  "ice": "https://raw.githubusercontent.com/luizbinario/pokemon-type-icons/main/icons/ice.svg",
+  "normal": "https://raw.githubusercontent.com/luizbinario/pokemon-type-icons/main/icons/normal.svg",
+  "poison": "https://raw.githubusercontent.com/luizbinario/pokemon-type-icons/main/icons/poison.svg",
+  "psychic": "https://raw.githubusercontent.com/luizbinario/pokemon-type-icons/main/icons/psychic.svg",
+  "rock": "https://raw.githubusercontent.com/luizbinario/pokemon-type-icons/main/icons/rock.svg",
+  "steel": "https://raw.githubusercontent.com/luizbinario/pokemon-type-icons/main/icons/steel.svg",
+  "water": "https://raw.githubusercontent.com/luizbinario/pokemon-type-icons/main/icons/water.svg"
+};
